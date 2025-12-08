@@ -20,38 +20,7 @@ Git is a distributed version control system that tracks changes in your code, le
 | pull request                 | A method of submitting contributions to a repository                                                                    |
 | HEAD                         | Represents your current working directory                                                                               |
 
-### Configuration
 
-| Key/Command                              | Description                                         |
-| ---------------------------------------- | --------------------------------------------------- |
-| `git config --global user.name [name]`   | Set author name to be used for all commits          |
-| `git config --global user.email [email]` | Set author email to be used for all commits         |
-| `git config color.ui true`               | Enables helpful colorization of command line output |
-
-### Core Commands
-
-| Key/Command                 | Description                                              |
-| --------------------------- | -------------------------------------------------------- |
-| `git init [directory]`      | Creates new local repository                             |
-| `git clone [repo]`          | Creates local copy of remote repository                  |
-| `git add [directory]`       | Stages specific [directory]                              |
-| `git add [file]`            | Stages specific [file]                                   |
-| `git add -A`                | Stages all changed files                                 |
-| `git add .`                 | Stages new and changed files, NOT deleted files          |
-| `git add -u`                | Stages changed and deleted files, NOT new files          |
-| `git commit -m "[message]"` | Commit everything that is staged                         |
-| `git status`                | Shows status of changes as untracked, modified or staged |
-
-### Synchronization of Changes
-
-| Key/Command   | Description                                                                           |
-| ------------- | ------------------------------------------------------------------------------------- |
-| `git fetch`   | Downloads all history from the remote branches                                        |
-| `git merge`   | Merges remote branch into current local branch                                        |
-| `git pull`    | Downloads all history from the remote branch and merges into the current local branch |
-| `git push`    | Pushes all the commits from the current local branch to its remote equivalent         |
-
-*Tip: `git pull` is the combination of `git fetch` and `git merge`*
 
 
 ### Gitignore
