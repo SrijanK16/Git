@@ -1,5 +1,5 @@
 # Git
-Getting started on Git
+Getting started on Git.
 
 -What is Git?
 
